@@ -149,13 +149,16 @@ html.sun-cursor,html.sun-cursor *{cursor:none!important}
 .about-card p,.vgrid p{color:#141414}
 @media (max-width:600px){.card p{padding:12px 13px}}
 
-.card .script{text-align:start;padding:18px 20px 20px;border-radius:10px;color:#141414;background-color:#C4A672;background-image:radial-gradient(130% 110% at 50% 45%,transparent 58%,rgba(70,44,14,.32) 100%),repeating-linear-gradient(0deg,rgba(80,52,18,.13) 0 1px,transparent 1px 5px),repeating-linear-gradient(90deg,rgba(80,52,18,.11) 0 2px,transparent 2px 11px),repeating-linear-gradient(90deg,rgba(235,214,160,.16) 0 1px,transparent 1px 4px),linear-gradient(180deg,rgba(214,186,128,.35),rgba(120,84,36,.18));border:1px solid rgba(232,190,90,.6);box-shadow:inset 0 0 22px rgba(60,38,12,.38),0 0 0 3px rgba(17,17,17,.6),0 0 0 4px rgba(232,190,90,.3)}
-.card .script p{background:none;border:0;box-shadow:none;border-radius:0;padding:0;margin:0;color:#141414;text-shadow:none}
-.card .script .slug{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 10px;font-weight:700;font-size:13.5px;line-height:1.6;letter-spacing:.03em;text-transform:uppercase}
-.card .script .slug .sn{font-weight:700;opacity:.7;flex:none}
+.card .script{position:relative;text-align:start;margin:12px 0;padding:24px 20px;border-radius:4px;color:#F4F1EA;background-color:rgba(16,19,38,.78);background-image:repeating-linear-gradient(0deg,rgba(232,190,90,.08) 0 1px,transparent 1px 6px),repeating-linear-gradient(90deg,rgba(232,190,90,.06) 0 1px,transparent 1px 13px),radial-gradient(130% 110% at 50% 45%,transparent 60%,rgba(0,0,0,.38) 100%);border:0;border-inline:1px solid rgba(232,190,90,.5);box-shadow:inset 0 0 24px rgba(0,0,0,.5)}
+.card .script::before,.card .script::after{content:"";position:absolute;inset-inline:-7px;height:12px;border-radius:999px;background:linear-gradient(180deg,#5A4620 0,#E8BE5A 42%,#B08F45 62%,#3A2E15 100%);box-shadow:0 2px 6px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,240,200,.35)}
+.card .script::before{top:-6px}
+.card .script::after{bottom:-6px}
+.card .script p{background:none;border:0;box-shadow:none;border-radius:0;padding:0;margin:0;color:#F4F1EA;text-shadow:none}
+.card .script .slug{color:var(--gold);display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 10px;font-weight:700;font-size:13.5px;line-height:1.6;letter-spacing:.03em;text-transform:uppercase}
+.card .script .slug .sn{font-weight:700;opacity:.85;color:var(--gold-hi);flex:none}
 .card .script .act{padding-inline:2ch;font-size:15px;line-height:1.8}
 .vgrid .card .script .act{font-size:14px}
-.card .script mark{color:inherit;padding:0 .12em;border-radius:2px;background:linear-gradient(transparent 42%,rgba(255,217,92,.82) 42%,rgba(255,217,92,.82) 92%,transparent 92%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.card .script mark{color:inherit;padding:0 .12em;border-radius:2px;background:linear-gradient(transparent 60%,rgba(232,190,90,.5) 60%,rgba(232,190,90,.5) 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
 @media (max-width:600px){.card .script{padding:13px 13px 15px}.card .script .act{padding-inline:0}.card .script .slug{font-size:12.5px}}
 </style>
 </head>

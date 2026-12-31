@@ -6,7 +6,7 @@
 <title>Tut Studios | Coming soon</title>
 <meta name="description" content="An Arabic audiovisual creative production platform that brings every stage of the work into one place, from the idea and development to final delivery.">
 <meta name="robots" content="noindex">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#111111">
 <meta name="color-scheme" content="dark">
@@ -133,6 +133,12 @@ h3{margin:0 0 8px;color:var(--cream);font-size:1.1rem;font-weight:900}
 @media (max-width:980px){.hero{grid-template-columns:1fr}.vgrid{grid-template-columns:1fr 1fr}.htext{text-align:center}.lead{border:0;padding:0}}
 @media (max-width:640px){.row.two,.vgrid{grid-template-columns:1fr}.chip{letter-spacing:.12em}}
 @media (prefers-reduced-motion:reduce){.amb>i,.stars>span,.halo .turn,.halo .turn::after,.h-star,.h-star::before,.h-star::after{animation:none}.h-star::before,.h-star::after{display:none}.vid video{display:none}.vid .still{display:block}.card,.card:hover{transition:none;transform:none}}
+
+@font-face{font-family:"Tut Script";src:url("../assets/fonts/kawkab-mono-arabic-400-normal.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Tut Script";src:url("../assets/fonts/kawkab-mono-arabic-700-normal.woff2") format("woff2");font-weight:700 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Tut Script";src:url("../assets/fonts/courier-prime-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"Tut Script";src:url("../assets/fonts/courier-prime-latin-700-normal.woff2") format("woff2");font-weight:700 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
+.lead b,h2,h3,p:not(.soon):not(.foot){font-family:"Tut Script","Courier New",monospace}
 </style>
 </head>
 <body>

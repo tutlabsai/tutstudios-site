@@ -1,189 +1,58 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tut Studios | استوديوهات توت الإبداعية</title>
-<meta name="claude:search" content="One-page landing site for Tut Studios, a creative production platform built for Arabic for film, animation, extended reality and, later, games. Dark page with the brand's gold, turquoise and cream colours, the emblem logo, grouped cards for the connected studios, a short note on classic and smart tools, and a contact section. Arabic first with an English toggle; also known as a company homepage or coming-soon page.">
-<meta name="description" content="استوديوهات توت الإبداعية: منصة إنتاج إبداعي مبنية بالعربية من الأساس، للأفلام والرسوم المتحركة والواقع الممتد. قريبًا، نسخة تجريبية محدودة.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#111111">
 <meta name="color-scheme" content="dark">
-<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<link rel="icon" href="assets/icon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="assets/icon-180.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Tut Studios">
-<meta property="og:title" content="Tut Studios | استوديوهات توت الإبداعية">
-<meta property="og:description" content="منصة إنتاج إبداعي مبنية بالعربية من الأساس، للأفلام والرسوم المتحركة والواقع الممتد. A creative production platform built for Arabic from the ground up, for film, animation and XR.">
-<meta property="og:url" content="https://tutstudios.com/">
-<meta property="og:image" content="https://tutstudios.com/assets/og.png">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/icon-32.png" type="image/png">
+<style>
+:root{--cream:#F4F1EA;--gold:#E8BE5A;--gold-hi:#EED8A2;--lapis:#26307A;--bg:#111111;--dim:#B4B2AD}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--cream);font-family:Arial,Helvetica,sans-serif;display:grid;place-items:center;min-height:100%;text-align:center;overflow-x:hidden}
+.glow{position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(60vmax 45vmax at 70% 20%,rgba(38,48,122,.55),transparent 70%),
+             radial-gradient(50vmax 40vmax at 20% 85%,rgba(38,48,122,.35),transparent 70%),
+             radial-gradient(30vmax 25vmax at 50% 45%,rgba(232,190,90,.10),transparent 70%)}
+main{padding:24px}
+.mark{position:relative;width:min(300px,62vw);aspect-ratio:1;margin:0 auto 28px}
+.mark img{position:absolute;inset:14%;width:72%;height:72%;object-fit:contain;filter:drop-shadow(0 0 18px rgba(232,190,90,.25))}
+.ring{position:absolute;inset:0;border-radius:50%;border:1.5px solid rgba(232,190,90,.55);box-shadow:0 0 0 6px var(--bg),0 0 0 7px rgba(244,241,234,.35),0 0 46px rgba(38,48,122,.8)}
+/* the gold dot round the ring: one transform only (rotate), stops with reduced motion */
+.orbit{position:absolute;inset:0;animation:turn 14s linear infinite}
+.orbit::before{content:"";position:absolute;top:-4px;left:calc(50% - 4px);width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 6px 2px rgba(232,190,90,.9),0 0 16px 4px rgba(232,190,90,.45)}
+@keyframes turn{to{transform:rotate(360deg)}}
+h1{margin:0 0 .25em;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.15;text-shadow:0 0 28px rgba(232,190,90,.28)}
+.soon{display:inline-block;margin:.4em 0 .6em;padding:.3em 1.1em;border:1px solid rgba(232,190,90,.6);border-radius:999px;color:var(--gold-hi);font-weight:900;font-size:clamp(1rem,2vw,1.25rem)}
+.en{margin:.2em 0 0;color:var(--dim);font-size:.95rem}
+.lang{display:inline-block;margin-top:22px;color:var(--dim);font-size:.85rem;text-decoration:none;border-bottom:1px solid rgba(180,178,173,.4)}
+.lang:hover{color:var(--gold-hi)}
+.about{max-width:34em;margin:18px auto 0;color:var(--cream);font-size:clamp(.98rem,1.6vw,1.12rem);line-height:1.8}
+.contact{margin:14px 0 0;color:var(--dim);font-size:.95rem}
+.contact a{color:var(--gold-hi);text-decoration:none;border-bottom:1px solid rgba(238,216,162,.45)}
+.contact a:hover{color:var(--gold)}
+@media (prefers-reduced-motion:reduce){.orbit{animation:none}}
+</style>
 </head>
 <body>
-
-<svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4zM14 6l3 3"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></symbol><symbol id="i-board" viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="7" rx="1"/><rect x="13" y="4" width="8" height="7" rx="1"/><rect x="3" y="13" width="8" height="7" rx="1"/><rect x="13" y="13" width="8" height="7" rx="1"/></symbol><symbol id="i-frames" viewBox="0 0 24 24"><rect x="3" y="5" width="12" height="12" rx="2"/><path d="M18 8v11H7M21 11v10H10"/></symbol><symbol id="i-cutout" viewBox="0 0 24 24"><circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><path d="M8 8.5L20 16M8 15.5L20 8"/></symbol><symbol id="i-stop" viewBox="0 0 24 24"><rect x="3" y="7" width="13" height="11" rx="2"/><path d="M16 11l5-3v9l-5-3"/><circle cx="9.5" cy="12.5" r="2.5"/></symbol><symbol id="i-motion" viewBox="0 0 24 24"><path d="M3 18c4 0 5-12 9-12s5 12 9 12"/><circle cx="12" cy="6" r="1.5"/></symbol><symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM4 7.5l8 4.5 8-4.5M12 12v9"/></symbol><symbol id="i-orbit" viewBox="0 0 24 24"><path d="M12 6l5 3v6l-5 3-5-3V9l5-3zM7 9l5 3 5-3M12 12v6"/><path d="M3 13c0 3 4 6 9 6s9-3 9-6"/></symbol><symbol id="i-xr" viewBox="0 0 24 24"><path d="M3 9a2 2 0 012-2h14a2 2 0 012 2v5a2 2 0 01-2 2h-4l-3-3-3 3H5a2 2 0 01-2-2V9z"/><circle cx="8" cy="11.5" r="1.3"/><circle cx="16" cy="11.5" r="1.3"/></symbol><symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 18l5-5 4 4 3-3 6 6"/></symbol><symbol id="i-logo" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 19 5"/><rect x="3" y="17" width="4" height="4"/><rect x="17" y="3" width="4" height="4"/><path d="M5 19L19 5"/></symbol><symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v5M12 16v5M3 12h5M16 12h5M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/></symbol><symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 7v10"/></symbol><symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></symbol><symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3M9 21h6"/></symbol><symbol id="i-mix" viewBox="0 0 24 24"><path d="M6 4v16M12 4v16M18 4v16"/><rect x="4" y="13" width="4" height="3" rx="1"/><rect x="10" y="7" width="4" height="3" rx="1"/><rect x="16" y="15" width="4" height="3" rx="1"/></symbol><symbol id="i-cut" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M3 15h18M8 5v4M16 5v4M8 15v4M16 15v4"/></symbol><symbol id="i-game" viewBox="0 0 24 24"><path d="M7 8h10a4 4 0 014 4v2a3 3 0 01-5.2 2L14 14h-4l-1.8 2A3 3 0 013 14v-2a4 4 0 014-4z"/><path d="M8 11v3M6.5 12.5h3M16 12h.01M18 13.5h.01"/></symbol><symbol id="i-classic" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h16"/><circle cx="17" cy="12" r="2"/></symbol><symbol id="i-smart" viewBox="0 0 24 24"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5z"/><path d="M19 15l1 2 2 1-2 1-1 2-1-2-2-1 2-1 1-2z"/></symbol><symbol id="i-one" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8"/><path d="M12 4v5M12 15v5M4 12h5M15 12h5"/></symbol></svg>
-
-<header class="top">
-  <a class="brand" href="#top" aria-label="Tut Studios">
-    <img src="assets/icon.svg" alt="" width="36" height="36">
-    <span>Tut Studios</span>
-  </a>
-  <button id="langBtn" class="lang" type="button" hidden>English</button>
-</header>
-
-<div id="top"></div>
-
-<!-- ===================== العربية ===================== -->
-<div class="lang-ar" lang="ar" dir="rtl">
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <img class="logo" src="assets/logo.svg" alt="شعار Tut Studios" width="2073" height="2364">
-      <div class="hero-text">
-        <p class="badge">قريبًا · نسخة تجريبية محدودة</p>
-        <h1>استوديوهات توت الإبداعية</h1>
-        <p class="lead">منصة إنتاج إبداعي مبنية بالعربية من الأساس، للأفلام والرسوم المتحركة والواقع الممتد.</p>
-        <p>من الفكرة الأولى إلى النسخة النهائية، في مكان واحد وبلغتك.</p>
-        <div class="actions">
-          <a class="btn" href="mailto:hello@tutstudios.com">تواصل معنا</a>
-          <a class="btn ghost" href="#studios-ar">تعرّف على الاستوديوهات</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="about">
-    <div class="wrap narrow">
-      <h2>منصة واحدة لكل مراحل الإنتاج</h2>
-      <p>Tut Studios منصة تجمع مراحل الإنتاج الإبداعي كلها: الكتابة والبحث والرسم والتحريك بكل أنواعه، والصورة والتصميم، والصوت والمونتاج، والواقع الممتد، والألعاب لاحقًا. وقد صُممت لتخدم صنّاع المحتوى العرب بلغتهم وقصصهم، أفرادًا كانوا أو فرقًا أو استوديوهات.</p>
-    </div>
-  </section>
-
-  <section class="ways">
-    <div class="wrap">
-      <h2>أساليب الإنتاج المعروفة، ومعها أدوات ذكية</h2>
-      <p class="sub">يتيح كل استوديو الطريقتين معًا، ولك أن تختار ما يناسب عملك.</p>
-      <ul class="trio"><li><svg class="ic" aria-hidden="true"><use href="#i-classic"/></svg><h3>الإنتاج التقليدي</h3><p>أساليب الإنتاج التي يعتمدها المحترفون في عملهم.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-smart"/></svg><h3>الأدوات الذكية</h3><p>أدوات مدعومة بالذكاء الاصطناعي تعينك على إنجاز عملك.</p></li></ul>
-    </div>
-  </section>
-
-  <section class="studios" id="studios-ar">
-    <div class="wrap">
-      <h2>استوديوهات المنصة</h2>
-      <p class="sub">تعمل الاستوديوهات كلها على مشروع واحد.</p>
-      <h3 class="group">الفكرة والتطوير</h3>
-      <ul class="grid"><li><svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg><h4>الكتابة والسيناريو</h4><p>كتابة القصة والسيناريو.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg><h4>البحث والتطوير</h4><p>جمع المراجع والأبحاث لكل مشروع.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-board"/></svg><h4>الستوري بورد</h4><p>رسم اللقطات قبل التنفيذ.</p></li></ul>
-      <h3 class="group">التحريك</h3>
-      <ul class="grid"><li><svg class="ic" aria-hidden="true"><use href="#i-frames"/></svg><h4>التحريك ثنائي الأبعاد</h4><p>التحريك بالرسم إطارًا بإطار.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-cutout"/></svg><h4>تحريك الكت أوت</h4><p>تحريك الشخصيات المكوّنة من أجزاء منفصلة.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-stop"/></svg><h4>الستوب موشن</h4><p>تحريك المجسمات بتصويرها لقطةً بلقطة.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-motion"/></svg><h4>الموشن جرافيك</h4><p>تحريك النصوص والرسوم.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-cube"/></svg><h4>النمذجة ثلاثية الأبعاد</h4><p>بناء النماذج ثلاثية الأبعاد.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-orbit"/></svg><h4>التحريك ثلاثي الأبعاد</h4><p>تحريك الشخصيات والمشاهد ثلاثية الأبعاد.</p></li></ul>
-      <h3 class="group">الصورة والتصميم</h3>
-      <ul class="grid"><li><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><h4>استوديو الصور</h4><p>إنشاء الصور وتعديلها.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-logo"/></svg><h4>استوديو اللوجو</h4><p>تصميم الشعارات.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg><h4>المؤثرات البصرية</h4><p>المؤثرات والتركيب.</p></li></ul>
-      <h3 class="group">الصوت والمونتاج</h3>
-      <ul class="grid"><li><svg class="ic" aria-hidden="true"><use href="#i-music"/></svg><h4>الموسيقى والأغاني</h4><p>تأليف الموسيقى التصويرية والأغاني، بنطق عربي سليم.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg><h4>الأصوات والحوار</h4><p>أصوات الشخصيات وتسجيل الحوار.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-wave"/></svg><h4>المؤثرات الصوتية والأجواء</h4><p>المؤثرات الصوتية وأصوات الأجواء المحيطة.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-mix"/></svg><h4>استوديو الصوت</h4><p>المكساج وضبط الصوت للنسخة النهائية.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-cut"/></svg><h4>المونتاج</h4><p>تجميع العمل في نسخته النهائية.</p></li></ul>
-      <h3 class="group">التجارب التفاعلية</h3>
-      <ul class="grid"><li><svg class="ic" aria-hidden="true"><use href="#i-xr"/></svg><h4>الواقع الممتد</h4><p>الإنتاج الافتراضي والعرض بالواقع الافتراضي والمعزز.</p></li><li class=soon><svg class="ic" aria-hidden="true"><use href="#i-game"/></svg><h4>الألعاب <span class="later">لاحقًا</span></h4><p>تصميم الألعاب.</p></li></ul>
-    </div>
-  </section>
-
-  <section class="status">
-    <div class="wrap narrow">
-      <h2>قريبًا: نسخة تجريبية محدودة</h2>
-      <p>نعمل الآن على تجهيز النسخة الأولى، وسنفتحها لعدد محدود من صنّاع الأفلام والرسوم المتحركة. وإن رغبت في أن تكون من أوائل مَن يجربونها، فراسلنا.</p>
-      <p class="mail"><a href="mailto:hello@tutstudios.com" dir="ltr">hello@tutstudios.com</a></p>
-    </div>
-  </section>
-
-  <section class="contact">
-    <div class="wrap">
-      <h2>تابعنا</h2>
-      <ul class="social">
-        <li><a href="https://www.instagram.com/tutstudiosofficial" rel="noopener noreferrer">إنستجرام <span dir="ltr">@tutstudiosofficial</span></a></li>
-        <li><a href="https://www.youtube.com/@tutstudiosofficial" rel="noopener noreferrer">يوتيوب <span dir="ltr">@tutstudiosofficial</span></a></li>
-        <li><a href="https://www.tiktok.com/@tutstudiosofficial" rel="noopener noreferrer">تيك توك <span dir="ltr">@tutstudiosofficial</span></a></li>
-        <li><a href="https://x.com/tutstudios" rel="noopener noreferrer">إكس <span dir="ltr">@tutstudios</span></a></li>
-      </ul>
-    </div>
-  </section>
-</div>
-
-<!-- ===================== English ===================== -->
-<div class="lang-en" lang="en" dir="ltr">
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <img class="logo" src="assets/logo.svg" alt="Tut Studios logo" width="2073" height="2364">
-      <div class="hero-text">
-        <p class="badge">Coming soon · Limited beta</p>
-        <h1>Tut Studios</h1>
-        <p class="lead">A creative production platform built for Arabic from the ground up, for film, animation and extended reality.</p>
-        <p>From the first idea to the final cut, in one place and in your language.</p>
-        <div class="actions">
-          <a class="btn" href="mailto:hello@tutstudios.com">Get in touch</a>
-          <a class="btn ghost" href="#studios-en">See the studios</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="about">
-    <div class="wrap narrow">
-      <h2>One platform for every stage of production</h2>
-      <p>Tut Studios brings the whole creative production process together: writing, research, drawing, every kind of animation, image and design, sound and editing, extended reality and, later, games. It is designed to serve Arab creators in their own language and with their own stories, whether they work alone, in teams or in studios.</p>
-    </div>
-  </section>
-
-  <section class="ways">
-    <div class="wrap">
-      <h2>Familiar production methods, with smart tools alongside</h2>
-      <p class="sub">Every studio offers both, and you choose what suits your work.</p>
-      <ul class="trio"><li><svg class="ic" aria-hidden="true"><use href="#i-classic"/></svg><h3>The classic pipeline</h3><p>The production methods professionals already know.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-smart"/></svg><h3>Smart tools</h3><p>AI-assisted tools that help with your work.</p></li></ul>
-    </div>
-  </section>
-
-  <section class="studios" id="studios-en">
-    <div class="wrap">
-      <h2>The studios</h2>
-      <p class="sub">All the studios work on one project.</p>
-      <h3 class="group">Idea &amp; development</h3>
-      <ul class="grid"><li><svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg><h4>Writing &amp; screenplay</h4><p>Writing stories and scripts.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg><h4>Research &amp; development</h4><p>References and research for each project.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-board"/></svg><h4>Storyboard</h4><p>Drawing shots before production.</p></li></ul>
-      <h3 class="group">Animation</h3>
-      <ul class="grid"><li><svg class="ic" aria-hidden="true"><use href="#i-frames"/></svg><h4>2D animation</h4><p>Frame-by-frame drawn animation.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-cutout"/></svg><h4>Cut-out animation</h4><p>Animating characters made of separate parts.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-stop"/></svg><h4>Stop motion</h4><p>Animating objects by shooting them frame by frame.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-motion"/></svg><h4>Motion graphics</h4><p>Animated text and graphics.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-cube"/></svg><h4>3D modeling</h4><p>Building 3D models.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-orbit"/></svg><h4>3D animation</h4><p>Animating 3D characters and scenes.</p></li></ul>
-      <h3 class="group">Image &amp; design</h3>
-      <ul class="grid"><li><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg><h4>Image studio</h4><p>Creating and editing images.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-logo"/></svg><h4>Logo studio</h4><p>Logo design.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg><h4>VFX</h4><p>Visual effects and compositing.</p></li></ul>
-      <h3 class="group">Sound &amp; editing</h3>
-      <ul class="grid"><li><svg class="ic" aria-hidden="true"><use href="#i-music"/></svg><h4>Music &amp; songs</h4><p>Composing soundtracks and songs, with clear Arabic pronunciation.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg><h4>Voices &amp; dialogue</h4><p>Character voices and recorded dialogue.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-wave"/></svg><h4>Sound effects &amp; ambience</h4><p>Sound effects and ambient sound.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-mix"/></svg><h4>Sound studio</h4><p>Mixing and finishing the sound for the final cut.</p></li><li><svg class="ic" aria-hidden="true"><use href="#i-cut"/></svg><h4>Editing</h4><p>Bringing the work to its final cut.</p></li></ul>
-      <h3 class="group">Interactive</h3>
-      <ul class="grid"><li><svg class="ic" aria-hidden="true"><use href="#i-xr"/></svg><h4>Extended reality (XR)</h4><p>Virtual production and VR and AR viewing.</p></li><li class=soon><svg class="ic" aria-hidden="true"><use href="#i-game"/></svg><h4>Games <span class="later">Later</span></h4><p>Game design.</p></li></ul>
-    </div>
-  </section>
-
-  <section class="status">
-    <div class="wrap narrow">
-      <h2>Coming soon: a limited beta</h2>
-      <p>We are preparing the first version and will open it to a small group of filmmakers and animators. If you would like to be among the first to try it, write to us.</p>
-      <p class="mail"><a href="mailto:hello@tutstudios.com">hello@tutstudios.com</a></p>
-    </div>
-  </section>
-
-  <section class="contact">
-    <div class="wrap">
-      <h2>Follow us</h2>
-      <ul class="social">
-        <li><a href="https://www.instagram.com/tutstudiosofficial" rel="noopener noreferrer">Instagram <span>@tutstudiosofficial</span></a></li>
-        <li><a href="https://www.youtube.com/@tutstudiosofficial" rel="noopener noreferrer">YouTube <span>@tutstudiosofficial</span></a></li>
-        <li><a href="https://www.tiktok.com/@tutstudiosofficial" rel="noopener noreferrer">TikTok <span>@tutstudiosofficial</span></a></li>
-        <li><a href="https://x.com/tutstudios" rel="noopener noreferrer">X <span>@tutstudios</span></a></li>
-      </ul>
-    </div>
-  </section>
-</div>
-
-<footer class="foot">
-  <div class="wrap">
-    <p dir="ltr">© 2026 Tut Studios</p>
+<div class="glow" aria-hidden="true"></div>
+<main>
+  <div class="mark">
+    <span class="ring" aria-hidden="true"></span>
+    <span class="orbit" aria-hidden="true"></span>
+    <img src="assets/logo.svg" alt="Tut Studios" width="691" height="788">
   </div>
-</footer>
-
-<script src="assets/site.js"></script>
+  <h1>استوديوهات توت الإبداعية</h1>
+  <p class="soon">قريبًا</p>
+  <p class="en" lang="en" dir="ltr">Tut Studios · Coming soon</p>
+  <p class="about">منصة عربية أولًا للإنتاج الإبداعي، تجمع مراحل العمل في مكان واحد: من الكتابة والتطوير حتى التسليم النهائي، للأفلام الحية والرسوم المتحركة والألعاب وتجارب الواقع الممتد، للأفراد والفرق والاستوديوهات.</p>
+  <p class="contact">للتواصل: <a href="mailto:hello@tutstudios.com" dir="ltr">hello@tutstudios.com</a></p>
+  <a class="lang" href="en/" hreflang="en">English</a>
+</main>
 </body>
 </html>

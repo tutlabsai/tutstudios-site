@@ -87,7 +87,7 @@ body{margin:0;background:transparent;color:var(--cream);font-family:Arial,Helvet
 @keyframes hsT{0%,66%,100%{opacity:0}33%{opacity:1}}
 @keyframes hsC{0%,33%,100%{opacity:0}66%{opacity:1}}
 .badge{display:inline-block;margin-bottom:14px;color:var(--gold);border:1px solid rgba(232,190,90,.25);background:rgba(232,190,90,.1);border-radius:999px;padding:4px 16px;font-size:11px;font-weight:900;letter-spacing:.26em}
-h1{margin:0;font-size:clamp(2.4rem,4.2vw,4.4rem);line-height:1.08;font-weight:900;color:var(--cream);text-shadow:0 4px 12px rgba(0,0,0,1),0 0 26px rgba(0,0,0,.96)}
+h1{margin:0;font-size:clamp(2.4rem,4.2vw,4.4rem);line-height:1.35;font-weight:900;color:var(--cream);text-shadow:0 4px 12px rgba(0,0,0,1),0 0 26px rgba(0,0,0,.96)}
 .soon{display:inline-flex;margin:18px 0 14px;padding:8px 22px;border:1px solid rgba(232,190,90,.4);border-radius:999px;background:rgba(232,190,90,.12);color:var(--gold);font-weight:900;font-size:clamp(1rem,1.6vw,1.2rem);box-shadow:0 0 28px rgba(232,190,90,.18)}
 .lead{border-inline-start:2px solid rgba(232,190,90,.6);padding-inline-start:18px;margin:0}
 .lead b{display:block;color:var(--cream);font-size:15px;line-height:1.9}
@@ -145,7 +145,7 @@ html.sun-cursor,html.sun-cursor *{cursor:none!important}
 .cur .sun-ico{display:block;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle,#FFF7D6 0,#E8BE5A 55%,#CB7054 100%);box-shadow:0 0 9px rgba(232,190,90,.85)}
 .cur:not(.is-on) .sun-ico{opacity:.5;box-shadow:none}
 
-@font-face{font-family:"Tut Title";src:url("assets/fonts/el-messiri-arabic-700-normal.woff2") format("woff2");font-weight:700 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Tut Title";src:url("assets/fonts/amiri-arabic-700-normal.woff2") format("woff2");font-weight:700 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
 h1,h2{font-family:"Tut Title",Arial,Helvetica,sans-serif;font-weight:700}
 
 .card p{color:#141414;text-shadow:none;padding:14px 16px;border-radius:10px;background-color:#E6D8AE;background-image:repeating-linear-gradient(0deg,rgba(110,80,35,.08) 0 1px,transparent 1px 6px),repeating-linear-gradient(90deg,rgba(110,80,35,.06) 0 2px,transparent 2px 13px),repeating-linear-gradient(90deg,rgba(255,248,224,.18) 0 1px,transparent 1px 5px),radial-gradient(120% 90% at 50% 40%,rgba(255,250,232,.45),rgba(150,110,50,.18));border:1px solid rgba(232,190,90,.75);box-shadow:inset 0 0 16px rgba(110,72,28,.22),0 0 0 3px rgba(17,17,17,.55),0 0 0 4px rgba(232,190,90,.35)}
@@ -178,6 +178,10 @@ h1,h2{font-family:"Tut Title",Arial,Helvetica,sans-serif;font-weight:700}
 @media (max-width:600px){.card .script .line{padding-inline:0}}
 @media (max-width:600px){.card .script{padding:0}.card .script .act{padding-inline:0}.card .script .slug{font-size:12.5px}}
 
+
+.intro{text-align:center;margin:0 0 22px}
+.intro-title{margin:0;font-size:clamp(1.9rem,3.4vw,3rem);line-height:1.5;color:var(--cream);text-shadow:0 4px 12px rgba(0,0,0,.9)}
+.intro-title .st{display:block;margin-top:6px;color:var(--gold);font-size:12px;letter-spacing:.35em}
 </style>
 </head>
 <body>
@@ -202,6 +206,7 @@ h1,h2{font-family:"Tut Title",Arial,Helvetica,sans-serif;font-weight:700}
     </div>
   </section>
   <div class="sep" aria-hidden="true"><i></i></div>
+  <header class="intro"><h2 class="intro-title" id="intro">السيناريو التعريفـــي: استوديوهات تـــوت الإبداعيـــة<span class="st" aria-hidden="true">✦ ✦ ✦</span></h2></header>
   <div class="row"><section class="card about-card" style="--i:0" aria-labelledby="about"><span class="cs a" aria-hidden="true">✦</span><span class="cs b" aria-hidden="true">✦</span><h2 id="about">من نحـــن</h2><div class="script"><p class="slug"><span class="sh">المشهد الأول</span><span aria-hidden="true"> – </span><span class="loc">استوديوهات تـــوت</span></p><p class="act">نحن منصة عربية للإنتاج الإبداعي المرئي والمسموع، تعمل <span class="dlg">كنظام تشغيل ذكي متكامل</span> (Smart OS)، وتجمع كافة مراحل الإنتاج الإبداعي للأعمال الفنية الدرامية المسموعة والمرئية والألعاب وتقنيات الواقع الممتد والمعزز <span class="dlg">في مكان واحد</span>، بدءاً من الفكرة والتطوير وحتى التسليم النهائي. انطلقنا لإنهاء تشتت أدوات الإنتاج، وتوفير بيئة رقمية موحّدة تدعم خطوط إنتاج التصوير الحي، والرسوم المتحركة بأنواعها. صُممت منصتنا لتمكين الأفراد، والفرق، والاستوديوهات، والجامعات من إدارة مشاريعهم بذكاء وسلاسة لإخراج <span class="dlg">أعمال تنافس عالمياً</span>.</p></div></section></div>
   <div class="sep" aria-hidden="true"><i></i></div>
   <nav aria-label="مراحل الرحلة"><ol class="steps"><li><a href="#s2">التطوير</a></li><li><a href="#s5">ما قبل الإنتاج</a></li><li><a href="#s6">الإنتاج</a></li><li><a href="#s7">ما بعد الإنتاج</a></li><li><a href="#s8">النشر والتوزيع</a></li></ol></nav>

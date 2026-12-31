@@ -4,86 +4,140 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tut Studios | استوديوهات توت الإبداعية</title>
+<meta name="description" content="منصة عربية للإنتاج الإبداعي تجمع مراحل العمل في مكان واحد، من الفكرة والتطوير حتى التسليم النهائي.">
 <meta name="robots" content="noindex">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#111111">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="assets/icon-32.png" type="image/png">
 <style>
-:root{--cream:#F4F1EA;--gold:#E8BE5A;--gold-hi:#EED8A2;--lapis:#26307A;--carnelian:#C1502E;--bg:#111111;--dim:#B4B2AD}
+:root{--cream:#F4F1EA;--gold:#E8BE5A;--gold-hi:#EED8A2;--carn:#C1502E;--turq:#4E9A98;--lapis:#26307A;--night:#111111;--ink:#141414;--line:#5D4E2C;--line-strong:#8E763C;--dim:#B4B2AD}
 *{box-sizing:border-box}
-html,body{min-height:100%}
-body{margin:0;background:var(--bg);color:var(--cream);font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
-.glow{position:fixed;inset:0;z-index:-1;pointer-events:none;
-  background:radial-gradient(60vmax 45vmax at 70% 20%,rgba(38,48,122,.55),transparent 70%),
-             radial-gradient(50vmax 40vmax at 20% 85%,rgba(38,48,122,.35),transparent 70%),
-             radial-gradient(30vmax 25vmax at 50% 45%,rgba(232,190,90,.10),transparent 70%)}
-main{max-width:46rem;margin:0 auto;padding:28px 20px 48px;text-align:center}
-/* the approved logo video, its edges fading into the page; the Aten sun turns on the thin ring round it */
-.mark{position:relative;width:min(560px,94vw);aspect-ratio:16/9;margin:0 auto 18px}
-.mark video,.mark .still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
-  -webkit-mask-image:radial-gradient(ellipse 62% 70% at 50% 50%,#000 58%,transparent 100%);
-          mask-image:radial-gradient(ellipse 62% 70% at 50% 50%,#000 58%,transparent 100%)}
-.mark .still{display:none}
-.ringbox{position:absolute;top:2%;left:50%;height:96%;aspect-ratio:1;transform:translateX(-50%)}
-.ring{position:absolute;inset:0;border-radius:50%;
-  border:1.5px solid rgba(232,190,90,.55);box-shadow:0 0 0 6px rgba(17,17,17,.35),0 0 0 7px rgba(244,241,234,.28),0 0 46px rgba(38,48,122,.8)}
-/* one transform only (rotate), stops with reduced motion */
-.orbit{position:absolute;inset:0;animation:turn 18s linear infinite}
-.orbit img{position:absolute;top:-17px;left:calc(50% - 17px);width:34px;height:34px;
-  filter:drop-shadow(0 0 5px rgba(232,190,90,.95)) drop-shadow(0 0 14px rgba(232,190,90,.5))}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:transparent;color:var(--cream);font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
+/* background: the platform home's glow, hieroglyph wall and living stars (same values as the platform) */
+.amb{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:var(--night)}
+.amb>i{position:absolute;display:block;border-radius:50%}
+.amb>i:nth-child(1){left:-12%;top:-8%;width:58vw;height:52vh;background:radial-gradient(closest-side,rgba(232,190,90,.2),rgba(193,80,46,.08) 45%,transparent 72%);animation:ambA 110s ease-in-out infinite}
+.amb>i:nth-child(2){right:-14%;top:12%;width:54vw;height:62vh;background:radial-gradient(closest-side,rgba(38,48,122,.55),rgba(38,48,122,.18) 50%,transparent 74%);animation:ambB 130s ease-in-out infinite}
+.amb>i:nth-child(3){left:18%;bottom:-20%;width:62vw;height:50vh;background:radial-gradient(closest-side,rgba(78,154,152,.18),rgba(38,48,122,.1) 50%,transparent 74%);animation:ambC 150s ease-in-out infinite}
+.amb>i:nth-child(4){right:16%;bottom:8%;width:34vw;height:34vh;background:radial-gradient(closest-side,rgba(38,48,122,.12),transparent 70%);animation:ambA 120s ease-in-out -40s infinite reverse}
+.amb::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22240%22 height=%22360%22 viewBox=%220 0 240 360%22 fill=%22none%22 stroke=%22%23E8BE5A%22 stroke-width=%221.6%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E %3Cpath d=%22M0 0v360M80 0v360M160 0v360M240 0v360%22 stroke-opacity=%22.35%22/%3E %3Cg transform=%22translate(20 14)%22%3E%3Ccircle cx=%2220%22 cy=%2214%22 r=%2210%22/%3E%3Ccircle cx=%2220%22 cy=%2214%22 r=%222.5%22/%3E%3C/g%3E %3Cg transform=%22translate(16 52)%22%3E%3Cpath d=%22M4 10l4-4 4 4 4-4 4 4 4-4 4 4 4-4 4 4%22/%3E%3C/g%3E %3Cg transform=%22translate(22 76)%22%3E%3Cpath d=%22M18 4v34M10 12h16M18 4c-6 0-8-4-8-6M18 4c6 0 8-4 8-6%22/%3E%3C/g%3E %3Cg transform=%22translate(14 126)%22%3E%3Cpath d=%22M6 20c6-8 12-11 20-11s14 3 20 11c-6 6-12 8-20 8S12 26 6 20z%22/%3E%3Ccircle cx=%2226%22 cy=%2218%22 r=%224%22/%3E%3Cpath d=%22M22 28l-2 10M30 28c1 5 5 9 10 9%22/%3E%3C/g%3E %3Cg transform=%22translate(24 182)%22%3E%3Cpath d=%22M16 2l14 26H2z%22/%3E%3Cpath d=%22M16 2l4 26%22/%3E%3C/g%3E %3Cg transform=%22translate(18 226)%22%3E%3Crect x=%228%22 y=%222%22 width=%2224%22 height=%2240%22 rx=%2212%22/%3E%3Cpath d=%22M4 48h32M14 14h12M14 24h12M14 34h12%22/%3E%3C/g%3E %3Cg transform=%22translate(16 290)%22%3E%3Cpath d=%22M6 34C6 18 14 8 34 2M4 34h24M12 34V18M20 34V10M28 34V5%22/%3E%3C/g%3E %3Cg transform=%22translate(100 10)%22%3E%3Cpath d=%22M4 30c8 0 14-4 18-12 4 8 10 12 18 12%22/%3E%3Cpath d=%22M22 18V4%22/%3E%3C/g%3E %3Cg transform=%22translate(96 58)%22%3E%3Cpath d=%22M8 2h32v10H8zM14 12v26M34 12v26M8 38h32%22/%3E%3C/g%3E %3Cg transform=%22translate(96 110) scale(2)%22 stroke-width=%22.8%22%3E%3Cpath d=%22M10.4 2.4h2.6c.8 0 1.3.6 1.3 1.4l.7 1.1-.7.3v.9l-.9.2-.2.9h-2.4l-.6-1.6z%22/%3E%3Cpath d=%22M7.6 8.4h8.8M12 8.4v4.8M7.6 8.4l-1.8 4.4M16.4 8.4l2.6 3.6%22/%3E%3Cpath d=%22M9.9 13.2h4.3l.8 3.2H9.1z%22/%3E%3Cpath d=%22M10.6 16.4l-2 5.1M13.7 16.4l2.6 5.1M7.4 21.5h2.2M15.3 21.5h2.3%22/%3E%3C/g%3E %3Cg transform=%22translate(96 178)%22%3E%3Cpath d=%22M4 12l4-4 4 4 4-4 4 4 4-4 4 4 4-4 4 4 4-4 4 4M4 24l4-4 4 4 4-4 4 4 4-4 4 4 4-4 4 4 4-4 4 4%22/%3E%3C/g%3E %3Cg transform=%22translate(104 214)%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2212%22/%3E%3Cpath d=%22M16 0v4M16 28v4M0 16h4M28 16h4M5 5l3 3M24 24l3 3M5 27l3-3M24 8l3-3%22/%3E%3C/g%3E %3Cg transform=%22translate(98 262)%22%3E%3Cpath d=%22M20 44c-10 0-16-6-16-14 6 0 12 4 16 14zM20 44c10 0 16-6 16-14-6 0-12 4-16 14z%22/%3E%3Cpath d=%22M20 44c-4-8-4-20 0-32 4 12 4 24 0 32z%22/%3E%3C/g%3E %3Cg transform=%22translate(96 320)%22%3E%3Crect x=%224%22 y=%224%22 width=%2240%22 height=%2218%22 rx=%222%22/%3E%3Cpath d=%22M4 13h40M14 4v18M24 4v18M34 4v18%22/%3E%3C/g%3E %3Cg transform=%22translate(176 16)%22%3E%3Cpath d=%22M6 8h28a6 6 0 010 12H6a6 6 0 010-12z%22/%3E%3Cpath d=%22M6 14h28%22/%3E%3C/g%3E %3Cg transform=%22translate(180 56)%22%3E%3Ccircle cx=%2216%22 cy=%2210%22 r=%228%22/%3E%3Cpath d=%22M16 18v22M6 28h20%22/%3E%3C/g%3E %3Cg transform=%22translate(174 112)%22%3E%3Cpath d=%22M8 4c8 0 10 6 10 14v24M28 4c-8 0-10 6-10 14%22/%3E%3Cpath d=%22M4 42h28%22/%3E%3C/g%3E %3Cg transform=%22translate(176 170)%22%3E%3Cpath d=%22M4 10c8-6 24-6 32 0M4 20c8-6 24-6 32 0M4 30c8-6 24-6 32 0%22/%3E%3C/g%3E %3Cg transform=%22translate(178 218)%22%3E%3Cpath d=%22M18 2c8 0 12 6 12 14 0 6-3 8-3 12l3 24H6l3-24c0-4-3-6-3-12 0-8 4-14 12-14z%22/%3E%3Cpath d=%22M11 36h14M11 44h14%22/%3E%3C/g%3E %3Cg transform=%22translate(172 300) scale(2)%22 stroke-width=%22.8%22%3E%3Cpath d=%22M3 21l1.8-13h5.4L11 21M13 21l.8-13h5.4L21 21%22/%3E%3Cpath d=%22M10.4 12h3.2v9h-3.2z%22/%3E%3Cpath d=%22M4.6 9.8h5.6M13.8 9.8h5.6M2 21h20%22/%3E%3Ccircle cx=%2212%22 cy=%227%22 r=%221.3%22/%3E%3C/g%3E %3C/svg%3E") repeat;background-size:240px 360px;opacity:.13;-webkit-mask-image:radial-gradient(ellipse at 50% 45%,#000 45%,transparent 95%);mask-image:radial-gradient(ellipse at 50% 45%,#000 45%,transparent 95%)}
+@keyframes ambA{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(2vw,-1vh,0) scale(1.04)}}
+@keyframes ambB{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(-2vw,1.5vh,0) scale(1.03)}}
+@keyframes ambC{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(1vw,-2vh,0) scale(1.04)}}
+.stars{position:absolute;inset:0}
+.stars>span{position:absolute;display:block;line-height:1;color:var(--gold);text-shadow:0 0 8px rgba(232,190,90,.85),0 0 18px rgba(232,190,90,.4);opacity:.5;animation:star ease-in-out infinite}
+@keyframes star{0%,100%{transform:translate(0,0) scale(.7);opacity:.3}50%{transform:translate(var(--dx,0),var(--dy,0)) scale(1.18);opacity:.95}}
+.page{width:min(1240px,100% - 32px);margin:0 auto;padding:24px 0 40px}
+/* top bar */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}
+.chip{display:inline-flex;align-items:center;height:36px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:rgba(17,17,17,.5);box-shadow:0 6px 24px rgba(0,0,0,.72),inset 0 1px 0 rgba(244,241,234,.08);color:var(--gold);font-size:11px;font-weight:900;letter-spacing:.26em}
+.lang{display:inline-flex;align-items:center;height:36px;padding:0 16px;border:1px solid rgba(142,118,60,.7);border-radius:999px;background:rgba(17,17,17,.6);color:var(--cream);font-size:12px;font-weight:900;text-decoration:none}
+.lang:hover{border-color:rgba(232,190,90,.5);color:var(--gold-hi)}
+/* panels: the home's large frames and cards */
+.panel{position:relative;border:1.5px solid rgba(232,190,90,.4);border-radius:36px;background:var(--night);overflow:hidden;
+  box-shadow:inset 0 0 0 4px rgba(17,17,17,.55),inset 0 0 0 5px rgba(232,190,90,.16),0 0 34px rgba(232,190,90,.12),0 25px 50px -12px rgba(0,0,0,.5);transition:border-color .45s,box-shadow .45s}
+.panel:hover{border-color:rgba(232,190,90,.6);box-shadow:inset 0 0 0 4px rgba(17,17,17,.55),inset 0 0 0 5px rgba(232,190,90,.22),0 0 46px rgba(232,190,90,.2),0 25px 50px -12px rgba(0,0,0,.5)}
+.panel::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 80% 20%,rgba(193,80,46,.14),transparent 38%),radial-gradient(circle at 20% 80%,rgba(38,48,122,.16),transparent 45%)}
+.card{position:relative;border:1.5px solid rgba(232,190,90,.36);border-radius:28px;background:rgba(17,17,17,.88);box-shadow:inset 0 0 0 4px rgba(17,17,17,.55),inset 0 0 0 5px rgba(232,190,90,.14),0 0 30px rgba(232,190,90,.1),0 0 45px rgba(0,0,0,.35);padding:26px 26px 22px;-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);transition:transform .3s,border-color .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:inset 0 0 0 4px rgba(17,17,17,.55),inset 0 0 0 5px rgba(232,190,90,.22),0 0 34px rgba(232,190,90,.3),0 0 45px rgba(0,0,0,.35)}
+/* the small golden dot that runs round a frame (the platform's rule): on hover here, so the page stays light */
+@supports (offset-path:padding-box){@media (prefers-reduced-motion:no-preference){
+.card::before,.panel.hero::before{content:"";position:absolute;top:0;left:0;z-index:5;width:5px;height:5px;border-radius:50%;pointer-events:none;background:var(--gold);box-shadow:0 0 4px 1px rgba(232,190,90,.7),0 0 9px 2px rgba(232,190,90,.3);offset-path:padding-box;offset-rotate:0deg;offset-distance:var(--at,0%);opacity:.75}
+.card:nth-child(2)::before{--at:23%}.card:nth-child(3)::before{--at:51%}.card:nth-child(4)::before{--at:74%}
+.card:hover::before,.panel.hero:hover::before{animation:frame 42s linear infinite}
+@keyframes frame{from{offset-distance:var(--at,0%)}to{offset-distance:calc(var(--at,0%) + 100%)}}
+}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(22px,4vw,44px)}
+.hero>*{position:relative;z-index:1}
+.vid{position:relative;aspect-ratio:864/480;border:1px solid var(--line);border-radius:28px;overflow:hidden;background:#0b0b0b}
+.vid video,.vid .still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vid .still{display:none}
+/* the golden dot turns round the logo with no ring under it, leaving a soft flame behind it
+   (rotate + opacity only; stops with reduced motion and when the tab is hidden) */
+.halo{position:absolute;top:4%;left:50%;height:92%;aspect-ratio:1;transform:translateX(-50%);pointer-events:none}
+.halo .turn{position:absolute;inset:0;animation:turn 14s linear infinite}
+.halo .turn::after{content:"";position:absolute;inset:-2px;border-radius:50%;
+  background:conic-gradient(from 0deg,transparent 0deg 292deg,rgba(193,80,46,.18) 318deg,rgba(203,112,84,.5) 340deg,rgba(232,190,90,.85) 354deg,rgba(238,216,162,.95) 360deg);
+  -webkit-mask:radial-gradient(closest-side,transparent calc(100% - 5px),#000 calc(100% - 3px),#000 calc(100% - 1px),transparent 100%);
+          mask:radial-gradient(closest-side,transparent calc(100% - 5px),#000 calc(100% - 3px),#000 calc(100% - 1px),transparent 100%);
+  filter:blur(1.6px);animation:flame 1.8s ease-in-out infinite}
+.halo .turn::before{content:"";position:absolute;z-index:1;top:-4px;left:calc(50% - 4px);width:8px;height:8px;border-radius:50%;background:var(--gold-hi);box-shadow:0 0 6px 2px rgba(232,190,90,.95),0 0 16px 5px rgba(232,190,90,.5),0 0 26px 8px rgba(193,80,46,.28)}
+@keyframes flame{0%,100%{opacity:.75}50%{opacity:1}}
 @keyframes turn{to{transform:rotate(360deg)}}
-h1{margin:0 0 .25em;font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.15;text-shadow:0 0 28px rgba(232,190,90,.28)}
-.soon{display:inline-block;margin:.4em 0 .6em;padding:.3em 1.1em;border:1px solid rgba(232,190,90,.6);border-radius:999px;color:var(--gold-hi);font-weight:900;font-size:clamp(1rem,2vw,1.25rem)}
-.en{margin:.2em 0 0;color:var(--dim);font-size:.95rem}
-.about{margin:30px auto 0;max-width:38em;text-align:start}
-.about section{margin:0 0 22px;padding:16px 18px;border:1px solid rgba(232,190,90,.22);border-radius:16px;background:rgba(17,17,17,.55)}
-.about h2{margin:0 0 8px;color:var(--gold-hi);font-size:1.2rem}
-.about p,.about li{margin:0;color:var(--cream);font-size:1.02rem;line-height:1.9}
-.about ul{margin:0;padding-inline-start:1.2em}
-.about li{margin-bottom:8px}
-.about li b{color:var(--gold)}
-.contact{margin:8px 0 0;color:var(--dim);font-size:.95rem}
-.contact a{color:var(--gold-hi);text-decoration:none;border-bottom:1px solid rgba(238,216,162,.45)}
-.contact a:hover{color:var(--gold)}
-.lang{display:inline-block;margin-top:22px;color:var(--dim);font-size:.85rem;text-decoration:none;border-bottom:1px solid rgba(180,178,173,.4)}
-.lang:hover{color:var(--gold-hi)}
-@media (prefers-reduced-motion:reduce){.orbit{animation:none}.mark video{display:none}.mark .still{display:block}}
+.htext{text-align:start}
+h1{margin:0;font-size:clamp(2.4rem,4.2vw,4.4rem);line-height:1.08;font-weight:900;color:var(--cream);text-shadow:0 4px 12px rgba(0,0,0,1),0 0 26px rgba(0,0,0,.96)}
+.soon{display:inline-flex;margin:18px 0 14px;padding:8px 22px;border:1px solid rgba(232,190,90,.4);border-radius:999px;background:rgba(232,190,90,.12);color:var(--gold);font-weight:900;font-size:clamp(1rem,1.6vw,1.2rem);box-shadow:0 0 28px rgba(232,190,90,.18)}
+.lead{border-inline-start:2px solid rgba(232,190,90,.6);padding-inline-start:18px;margin:0}
+.lead b{display:block;color:var(--cream);font-size:15px;line-height:1.9}
+.lead small{display:block;margin-top:4px;color:var(--gold);font-size:12px;font-weight:900;line-height:1.8}
+/* divider: the carved gold line with the sun disc */
+.sep{display:flex;align-items:center;justify-content:center;height:56px;position:relative}
+.sep::before{content:"";position:absolute;left:8%;right:8%;top:50%;height:1px;background:linear-gradient(90deg,transparent,rgba(232,190,90,.5),transparent)}
+.sep i{position:relative;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle,var(--gold-hi),var(--gold) 55%,rgba(232,190,90,.35));box-shadow:0 0 18px rgba(232,190,90,.6)}
+.sep i::before,.sep i::after{content:"";position:absolute;top:50%;width:7px;height:7px;margin-top:-3.5px;transform:rotate(45deg);border:1px solid rgba(232,190,90,.7);background:var(--night)}
+.sep i::before{right:calc(100% + 10px)}.sep i::after{left:calc(100% + 10px)}
+/* sections */
+.eyebrow{margin:0 0 6px;color:var(--gold-hi);font-size:13px;font-weight:700}
+h2{margin:0 0 12px;color:var(--cream);font-size:clamp(1.6rem,2.4vw,2rem);font-weight:900;line-height:1.25}
+.card p{margin:0;color:var(--dim);font-size:15.5px;line-height:2}
+.row{display:grid;gap:22px}
+.row.two{grid-template-columns:1fr 1fr}
+.about-card{padding:clamp(24px,3.4vw,40px)}
+.about-card p{color:var(--cream);font-size:16.5px}
+.values{padding:clamp(22px,3.4vw,40px)}
+.values>*{position:relative;z-index:1}
+.values .head{margin-bottom:22px}
+.vgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.vgrid .card{padding:22px 20px}
+.ic{display:flex;align-items:center;justify-content:center;width:56px;height:56px;margin-bottom:16px;border:1px solid rgba(193,80,46,.3);border-radius:16px;background:rgba(193,80,46,.1);box-shadow:0 0 24px rgba(193,80,46,.2)}
+.ic svg{width:28px;height:28px;fill:none;stroke:var(--gold-hi);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 10px rgba(193,80,46,.45))}
+h3{margin:0 0 8px;color:var(--cream);font-size:1.1rem;font-weight:900}
+.vgrid p{font-size:14px;line-height:1.9}
+.contact{margin-top:26px;text-align:center;padding:26px}
+.contact>*{position:relative;z-index:1}
+.contact p{margin:0;color:var(--dim)}
+.contact a{display:inline-flex;margin-top:12px;height:40px;align-items:center;padding:0 22px;border:1px solid rgba(232,190,90,.4);border-radius:999px;background:var(--gold);color:var(--ink);font-weight:900;font-size:14px;text-decoration:none;box-shadow:0 0 30px rgba(232,190,90,.32)}
+.contact a:hover{background:var(--gold-hi)}
+.foot{margin:22px 0 0;text-align:center;color:var(--dim);font-size:12px}
+@media (max-width:980px){.hero{grid-template-columns:1fr}.vgrid{grid-template-columns:1fr 1fr}.htext{text-align:center}.lead{border:0;padding:0}}
+@media (max-width:640px){.row.two,.vgrid{grid-template-columns:1fr}.chip{letter-spacing:.12em}}
+@media (prefers-reduced-motion:reduce){.amb>i,.stars>span,.halo .turn,.halo .turn::after{animation:none}.vid video{display:none}.vid .still{display:block}.card,.card:hover{transition:none;transform:none}}
 </style>
 </head>
 <body>
-<div class="glow" aria-hidden="true"></div>
-<main>
-  <div class="mark">
-    <video src="assets/cs/logo-reveal.mp4" poster="assets/cs/logo-reveal-poster.jpg" autoplay muted playsinline preload="auto" width="864" height="480" aria-label="Tut Studios"></video>
-    <img class="still" src="assets/cs/logo-reveal-poster.jpg" alt="Tut Studios" width="864" height="480">
-    <span class="ringbox" aria-hidden="true"><span class="ring"></span>
-    <span class="orbit"><img src="assets/cs/aten.png" alt="" width="34" height="34"></span></span>
-  </div>
-  <h1>استوديوهات توت الإبداعية</h1>
-  <p class="soon">قريبًا</p>
-  <p class="en" lang="en" dir="ltr">Tut Studios · Coming soon</p>
-  <div class="about">
-  <section>
-    <h2>من نحن</h2>
-    <p>نحن منصة عربية للإنتاج الإبداعي تعمل كنظام تشغيل ذكي متكامل (Smart OS) يجمع كافة مراحل العمل في مكان واحد، بدءاً من الفكرة والتطوير وحتى التسليم النهائي. انطلقنا لإنهاء تشتت أدوات الإنتاج، وتوفير بيئة رقمية موحّدة تدعم خطوط إنتاج التصوير الحي، والرسوم المتحركة بأنواعها، والألعاب، وتجارب الواقع الممتد. صُممت منصتنا لتمكين الأفراد، والفرق، والاستوديوهات، والجامعات من إدارة مشاريعهم بذكاء وسلاسة لإخراج أعمال تنافس عالمياً.</p>
+<div class="amb" aria-hidden="true"><i></i><i></i><i></i><i></i><span class="stars"><span style="left:6%;top:14%;font-size:14px;animation-duration:13s;animation-delay:-0s;--dx:4px;--dy:-5px">✦</span><span style="left:27%;top:29%;font-size:18px;animation-duration:18s;animation-delay:-6.2s;--dx:5px;--dy:3px">✦</span><span style="left:35%;top:82%;font-size:11px;animation-duration:14s;animation-delay:-1.4s;--dx:-4px;--dy:-4px">✦</span><span style="left:44%;top:9%;font-size:13px;animation-duration:17s;animation-delay:-8.3s;--dx:3px;--dy:5px">✦</span><span style="left:61%;top:73%;font-size:16px;animation-duration:19s;animation-delay:-2.2s;--dx:4px;--dy:-3px">✦</span><span style="left:78%;top:57%;font-size:14px;animation-duration:16s;animation-delay:-5.5s;--dx:5px;--dy:4px">✦</span><span style="left:86%;top:33%;font-size:9px;animation-duration:13s;animation-delay:-7.1s;--dx:-4px;--dy:3px">✦</span><span style="left:12%;top:88%;font-size:15px;animation-duration:17s;animation-delay:-10.4s;--dx:-5px;--dy:-3px">✦</span><span style="left:89%;top:8%;font-size:17px;animation-duration:20s;animation-delay:-6.8s;--dx:-3px;--dy:4px">✦</span><span style="left:3%;top:46%;font-size:10px;animation-duration:15s;animation-delay:-11.6s;--dx:4px;--dy:-4px">✦</span></span></div>
+<div class="page">
+  <header class="top">
+    <span class="chip" dir="ltr">TUT STUDIOS · SMART OS</span>
+    <a class="lang" href="en/" hreflang="en" lang="en">English</a>
+  </header>
+  <section class="panel hero" aria-label="استوديوهات توت الإبداعية">
+    <div class="vid">
+      <video src="assets/cs/logo-reveal.mp4" poster="assets/cs/logo-reveal-poster.jpg" autoplay muted playsinline preload="auto" width="864" height="480" aria-label="Tut Studios"></video>
+      <img class="still" src="assets/cs/logo-reveal-poster.jpg" alt="Tut Studios" width="864" height="480">
+      <span class="halo" aria-hidden="true"><span class="turn"></span></span>
+    </div>
+    <div class="htext">
+      <h1>استوديوهات توت الإبداعية</h1>
+      <p class="soon">قريبًا</p>
+      <p class="lead"><b>منصة عربية للإنتاج الإبداعي، من الفكرة والتطوير وحتى التسليم النهائي.</b><small lang="en" dir="ltr">Tut Studios · Coming soon</small></p>
+    </div>
   </section>
-  <section>
-    <h2>رؤيتنا</h2>
-    <p>أن نكون الوجهة الرقمية الأولى والمُمكِّن الأساسي لصناعة الإنتاج الإبداعي والرقمي في العالم العربي؛ عبر تقديم نظام تشغيل ذكي متكامل (Smart OS) يوظّف أحدث التقنيات الذكية لتوحيد مسارات العمل، وضمان سلاسة الإنتاج، وتحقيق أعلى مستويات الجودة والسهولة والسرعة في الأداء، لتمكين الصنّاع العرب من المنافسة عالمياً.</p>
+  <div class="sep" aria-hidden="true"><i></i></div>
+  <div class="row"><section class="card about-card" aria-labelledby="about"><p class="eyebrow">About Us</p><h2 id="about">من نحن</h2><p>نحن منصة عربية للإنتاج الإبداعي تعمل كنظام تشغيل ذكي متكامل (Smart OS) يجمع كافة مراحل العمل في مكان واحد، بدءاً من الفكرة والتطوير وحتى التسليم النهائي. انطلقنا لإنهاء تشتت أدوات الإنتاج، وتوفير بيئة رقمية موحّدة تدعم خطوط إنتاج التصوير الحي، والرسوم المتحركة بأنواعها، والألعاب، وتجارب الواقع الممتد. صُممت منصتنا لتمكين الأفراد، والفرق، والاستوديوهات، والجامعات من إدارة مشاريعهم بذكاء وسلاسة لإخراج أعمال تنافس عالمياً.</p></section></div>
+  <div class="sep" aria-hidden="true"><i></i></div>
+  <div class="row two"><section class="card about-card" aria-labelledby="vision"><p class="eyebrow">Our Vision</p><h2 id="vision">رؤيتنا</h2><p>أن نكون الوجهة الرقمية الأولى والمُمكِّن الأساسي لصناعة الإنتاج الإبداعي والرقمي في العالم العربي؛ عبر تقديم نظام تشغيل ذكي متكامل (Smart OS) يوظّف أحدث التقنيات الذكية لتوحيد مسارات العمل، وضمان سلاسة الإنتاج، وتحقيق أعلى مستويات الجودة والسهولة والسرعة في الأداء، لتمكين الصنّاع العرب من المنافسة عالمياً.</p></section><section class="card about-card" aria-labelledby="mission"><p class="eyebrow">Our Mission</p><h2 id="mission">رسالتنا</h2><p>بناء وتطوير نظام تشغيل ذكي ومتكامل يوحّد مسارات الإنتاج الإبداعي، ويسخّر التقنيات الذكية لتسهيل العمليات وتسريع الأداء، بما يمنح المبدعين، والاستوديوهات، والمؤسسات التعليمية بيئة عمل متناغمة ترفع جودة المخرجات وتدعهم يركزون على جوهر الإبداع.</p></section></div>
+  <div class="sep" aria-hidden="true"><i></i></div>
+  <section class="panel values" aria-labelledby="values">
+    <div class="head"><p class="eyebrow">Our Core Values</p><h2 id="values">قيمنا الأساسية</h2></div>
+    <ul class="vgrid"><li class="card"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.6"/><circle cx="18" cy="6" r="2.6"/><circle cx="12" cy="18" r="2.6"/><path d="M8.3 7.4l2.4 8.2M15.7 7.4l-2.4 8.2M8.6 6h6.8"/></svg></span><h3>التكامل الذكي</h3><p>نؤمن بأن العمل الإبداعي يزدهر ضمن نظام موحّد يربط كل الأدوات والمراحل بسلاسة وذكاء.</p></li><li class="card"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2.5L5 13.5h6l-1 8 8-11h-6z"/></svg></span><h3>السرعة والكفاءة</h3><p>نوظّف التقنيات الذكية لاختصار الوقت والجهد وضمان أعلى جودة وسرعة في الأداء.</p></li><li class="card"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M3 12l9 4.5 9-4.5M3 16.5l9 4.5 9-4.5"/></svg></span><h3>المرونة</h3><p>نصمم حلولاً تتكيف مع احتياجات المبدع الفرد، وتتسع لتلائم مشاريع الاستوديوهات الكبرى والجامعات.</p></li><li class="card"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.2"/><path d="M12 1.5v1.6M12 12.9v1.6M5.5 8h1.6M16.9 8h1.6M7.4 3.4l1.1 1.1M15.5 11.5l1.1 1.1M7.4 12.6l1.1-1.1M15.5 4.5l1.1-1.1"/><path d="M8.5 22.5l3.5-6 3.5 6"/></svg></span><h3>تمكين الصانع العربي</h3><p>نضع صناع المحتوى والطلاب في قلب اهتمامنا لنمنحهم الأدوات التي تحول أفكارهم الطموحة إلى واقع ملموس.</p></li></ul>
   </section>
-  <section>
-    <h2>رسالتنا</h2>
-    <p>بناء وتطوير نظام تشغيل ذكي ومتكامل يوحّد مسارات الإنتاج الإبداعي، ويسخّر التقنيات الذكية لتسهيل العمليات وتسريع الأداء، بما يمنح المبدعين، والاستوديوهات، والمؤسسات التعليمية بيئة عمل متناغمة ترفع جودة المخرجات وتدعهم يركزون على جوهر الإبداع.</p>
-  </section>
-  <section>
-    <h2>قيمنا الأساسية</h2>
-    <ul><li><b>التكامل الذكي:</b> نؤمن بأن العمل الإبداعي يزدهر ضمن نظام موحّد يربط كل الأدوات والمراحل بسلاسة وذكاء.</li><li><b>السرعة والكفاءة:</b> نوظّف التقنيات الذكية لاختصار الوقت والجهد وضمان أعلى جودة وسرعة في الأداء.</li><li><b>المرونة:</b> نصمم حلولاً تتكيف مع احتياجات المبدع الفرد، وتتسع لتلائم مشاريع الاستوديوهات الكبرى والجامعات.</li><li><b>تمكين الصانع العربي:</b> نضع صناع المحتوى والطلاب في قلب اهتمامنا لنمنحهم الأدوات التي تحول أفكارهم الطموحة إلى واقع ملموس.</li></ul>
-  </section>
-  </div>
-  <p class="contact">للتواصل: <a href="mailto:hello@tutstudios.com" dir="ltr">hello@tutstudios.com</a></p>
-  <a class="lang" href="en/" hreflang="en">English</a>
-</main>
+  <section class="panel contact"><p>للتواصل</p><a href="mailto:hello@tutstudios.com" dir="ltr">hello@tutstudios.com</a></section>
+  <p class="foot">© ٢٠٢٦ استوديوهات توت الإبداعية</p>
+</div>
 </body>
 </html>

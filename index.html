@@ -147,10 +147,12 @@ h3{margin:0 0 8px;color:var(--cream);font-size:1.1rem;font-weight:900}
 .snd,.lang{-webkit-user-select:none;user-select:none}
 .mus{border-color:rgba(232,190,90,.7)}
 .mus .harp{flex:none;width:18px;height:18px;fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.mus .snd-t{font-family:"Tut Script","Courier New",monospace;font-size:14px;font-weight:700;color:var(--cream)}
+.snd .snd-t{white-space:nowrap;font-family:"Tut Script","Courier New",monospace;font-size:14px;font-weight:700;color:var(--cream)}
 html.sun-cursor,html.sun-cursor *{cursor:none!important}
 .cur .sun-ico{display:block;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle,#FFF7D6 0,#E8BE5A 55%,#CB7054 100%);box-shadow:0 0 9px rgba(232,190,90,.85)}
+.cur .sun-ico{flex:none}
 .cur:not(.is-on) .sun-ico{opacity:.5;box-shadow:none}
+@media (max-width:500px){.cur .snd-t{display:none}}
 
 @font-face{font-family:"Tut Title";src:url("assets/fonts/amiri-arabic-700-normal.woff2") format("woff2");font-weight:700 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
 h1,h2{font-family:"Tut Title",Arial,Helvetica,sans-serif;font-weight:700}
@@ -203,7 +205,7 @@ h1,h2{font-family:"Tut Title",Arial,Helvetica,sans-serif;font-weight:700}
 <div class="page">
   <header class="top">
     <span class="chip" dir="ltr">TUT STUDIOS</span>
-    <span class="tools"><button class="snd cur" type="button" aria-pressed="false" data-on="تشغيل مؤشر الشمس" data-off="الرجوع للماوس العادي" aria-label="تشغيل مؤشر الشمس" title="تشغيل مؤشر الشمس" hidden><span class="sun-ico" aria-hidden="true"></span></button><button class="snd mus" type="button" aria-pressed="false" data-on="تشغيل الصوت" data-off="إيقاف الصوت" aria-label="تشغيل الصوت" title="تشغيل الصوت" hidden><svg class="harp" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 20.5C6.5 12.5 11 6 18 3.5"/><path d="M18 3.5V20.5"/><path d="M4.5 20.5H19.5"/><path d="M9 14.2V20.5"/><path d="M12 9.6V20.5"/><path d="M15 6.3V20.5"/></svg><span class="snd-t">صوت</span><span class="snd-dot" aria-hidden="true"></span></button>
+    <span class="tools"><button class="snd cur" type="button" aria-pressed="false" data-on="تشغيل ماوس الشمس" data-off="الرجوع للماوس العادي" aria-label="تشغيل ماوس الشمس" title="تشغيل ماوس الشمس" hidden><span class="sun-ico" aria-hidden="true"></span><span class="snd-t">ماوس</span></button><button class="snd mus" type="button" aria-pressed="false" data-on="تشغيل الصوت" data-off="إيقاف الصوت" aria-label="تشغيل الصوت" title="تشغيل الصوت" hidden><svg class="harp" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 20.5C6.5 12.5 11 6 18 3.5"/><path d="M18 3.5V20.5"/><path d="M4.5 20.5H19.5"/><path d="M9 14.2V20.5"/><path d="M12 9.6V20.5"/><path d="M15 6.3V20.5"/></svg><span class="snd-t">صوت</span><span class="snd-dot" aria-hidden="true"></span></button>
     <a class="lang" href="en/" hreflang="en" lang="en">English</a></span>
   </header>
   <section class="panel hero" aria-label="استوديوهات توت الإبداعية">

@@ -148,10 +148,12 @@ h3{margin:0 0 8px;color:var(--cream);font-size:1.1rem;font-weight:900}
 .snd,.lang{-webkit-user-select:none;user-select:none}
 .mus{border-color:rgba(232,190,90,.7)}
 .mus .harp{flex:none;width:18px;height:18px;fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.mus .snd-t{font-family:"Tut Script","Courier New",monospace;font-size:14px;font-weight:700;color:var(--cream)}
+.snd .snd-t{white-space:nowrap;font-family:"Tut Script","Courier New",monospace;font-size:14px;font-weight:700;color:var(--cream)}
 html.sun-cursor,html.sun-cursor *{cursor:none!important}
 .cur .sun-ico{display:block;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle,#FFF7D6 0,#E8BE5A 55%,#CB7054 100%);box-shadow:0 0 9px rgba(232,190,90,.85)}
+.cur .sun-ico{flex:none}
 .cur:not(.is-on) .sun-ico{opacity:.5;box-shadow:none}
+@media (max-width:620px){.cur .snd-t{display:none}}
 
 .card p{color:#141414;text-shadow:none;padding:14px 16px;border-radius:10px;background-color:#E6D8AE;background-image:repeating-linear-gradient(0deg,rgba(110,80,35,.08) 0 1px,transparent 1px 6px),repeating-linear-gradient(90deg,rgba(110,80,35,.06) 0 2px,transparent 2px 13px),repeating-linear-gradient(90deg,rgba(255,248,224,.18) 0 1px,transparent 1px 5px),radial-gradient(120% 90% at 50% 40%,rgba(255,250,232,.45),rgba(150,110,50,.18));border:1px solid rgba(232,190,90,.75);box-shadow:inset 0 0 16px rgba(110,72,28,.22),0 0 0 3px rgba(17,17,17,.55),0 0 0 4px rgba(232,190,90,.35)}
 .about-card p,.vgrid p{color:#141414}
@@ -201,7 +203,7 @@ html.sun-cursor,html.sun-cursor *{cursor:none!important}
 <div class="page">
   <header class="top">
     <span class="chip" dir="ltr">TUT STUDIOS · SMART OS</span>
-    <span class="tools"><button class="snd cur" type="button" aria-pressed="false" data-on="Use the sun cursor" data-off="Use the standard cursor" aria-label="Use the sun cursor" title="Use the sun cursor" hidden><span class="sun-ico" aria-hidden="true"></span></button><button class="snd mus" type="button" aria-pressed="false" data-on="Turn sound on" data-off="Turn sound off" aria-label="Turn sound on" title="Turn sound on" hidden><svg class="harp" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 20.5C6.5 12.5 11 6 18 3.5"/><path d="M18 3.5V20.5"/><path d="M4.5 20.5H19.5"/><path d="M9 14.2V20.5"/><path d="M12 9.6V20.5"/><path d="M15 6.3V20.5"/></svg><span class="snd-t">Sound</span><span class="snd-dot" aria-hidden="true"></span></button>
+    <span class="tools"><button class="snd cur" type="button" aria-pressed="false" data-on="Use the sun cursor" data-off="Back to normal cursor" aria-label="Use the sun cursor" title="Use the sun cursor" hidden><span class="sun-ico" aria-hidden="true"></span><span class="snd-t">Cursor</span></button><button class="snd mus" type="button" aria-pressed="false" data-on="Turn sound on" data-off="Turn sound off" aria-label="Turn sound on" title="Turn sound on" hidden><svg class="harp" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 20.5C6.5 12.5 11 6 18 3.5"/><path d="M18 3.5V20.5"/><path d="M4.5 20.5H19.5"/><path d="M9 14.2V20.5"/><path d="M12 9.6V20.5"/><path d="M15 6.3V20.5"/></svg><span class="snd-t">Sound</span><span class="snd-dot" aria-hidden="true"></span></button>
     <a class="lang" href="../" hreflang="ar" lang="ar">العربية</a></span>
   </header>
   <section class="panel hero" aria-label="Tut Studios">

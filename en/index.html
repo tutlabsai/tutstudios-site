@@ -44,8 +44,8 @@ body{margin:0;background:transparent;color:var(--cream);font-family:Arial,Helvet
 .snd{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px;border:1px solid rgba(232,190,90,.45);border-radius:999px;background:rgba(17,17,17,.6);color:var(--gold);font-size:17px;line-height:1;cursor:pointer;box-shadow:0 0 18px rgba(232,190,90,.12);transition:border-color .3s,box-shadow .3s,color .3s}
 .snd:hover{border-color:var(--gold);color:var(--gold-hi)}
 .snd.is-on{color:var(--gold-hi);border-color:var(--gold);box-shadow:0 0 22px rgba(232,190,90,.35)}
-.snd-dot{width:6px;height:6px;border-radius:50%;background:rgba(244,241,234,.3);transition:background .3s,box-shadow .3s}
-.snd.is-on .snd-dot{background:var(--carn);box-shadow:0 0 8px var(--carn)}
+.snd-dot{flex:none;width:9px;height:9px;border-radius:50%;background:#77746d;transition:background .3s,box-shadow .3s}
+.snd.is-on .snd-dot{background:var(--gold);box-shadow:0 0 10px 1px rgba(232,190,90,.85)}
 .snd:focus-visible,.lang:focus-visible{outline:2px solid #CB7054;outline-offset:3px}
 .panel{position:relative;border:1.5px solid rgba(232,190,90,.4);border-radius:36px;background:var(--night);overflow:hidden;
   box-shadow:inset 0 0 0 4px rgba(17,17,17,.55),inset 0 0 0 5px rgba(232,190,90,.16),0 0 34px rgba(232,190,90,.12),0 25px 50px -12px rgba(0,0,0,.5);transition:border-color .45s,box-shadow .45s}
@@ -144,6 +144,11 @@ h3{margin:0 0 8px;color:var(--cream);font-size:1.1rem;font-weight:900}
 .lead b,h2,h3,p:not(.soon):not(.foot){font-family:"Tut Script","Courier New",monospace}
 
 .snd[hidden]{display:none}
+@media (max-width:460px){.top{flex-wrap:wrap}.chip{white-space:nowrap}}
+.snd,.lang{-webkit-user-select:none;user-select:none}
+.mus{border-color:rgba(232,190,90,.7)}
+.mus .harp{flex:none;width:18px;height:18px;fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.mus .snd-t{font-family:"Tut Script","Courier New",monospace;font-size:14px;font-weight:700;color:var(--cream)}
 html.sun-cursor,html.sun-cursor *{cursor:none!important}
 .cur .sun-ico{display:block;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle,#FFF7D6 0,#E8BE5A 55%,#CB7054 100%);box-shadow:0 0 9px rgba(232,190,90,.85)}
 .cur:not(.is-on) .sun-ico{opacity:.5;box-shadow:none}
@@ -196,7 +201,7 @@ html.sun-cursor,html.sun-cursor *{cursor:none!important}
 <div class="page">
   <header class="top">
     <span class="chip" dir="ltr">TUT STUDIOS · SMART OS</span>
-    <span class="tools"><button class="snd cur" type="button" aria-pressed="false" data-on="Use the sun cursor" data-off="Use the standard cursor" aria-label="Use the sun cursor" title="Use the sun cursor" hidden><span class="sun-ico" aria-hidden="true"></span></button><button class="snd" type="button" aria-pressed="false" data-on="Play music" data-off="Stop music" aria-label="Play music" title="Play music" hidden><span class="note" aria-hidden="true">♪</span><span class="snd-dot" aria-hidden="true"></span></button>
+    <span class="tools"><button class="snd cur" type="button" aria-pressed="false" data-on="Use the sun cursor" data-off="Use the standard cursor" aria-label="Use the sun cursor" title="Use the sun cursor" hidden><span class="sun-ico" aria-hidden="true"></span></button><button class="snd mus" type="button" aria-pressed="false" data-on="Turn sound on" data-off="Turn sound off" aria-label="Turn sound on" title="Turn sound on" hidden><svg class="harp" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 20.5C6.5 12.5 11 6 18 3.5"/><path d="M18 3.5V20.5"/><path d="M4.5 20.5H19.5"/><path d="M9 14.2V20.5"/><path d="M12 9.6V20.5"/><path d="M15 6.3V20.5"/></svg><span class="snd-t">Sound</span><span class="snd-dot" aria-hidden="true"></span></button>
     <a class="lang" href="../" hreflang="ar" lang="ar">العربية</a></span>
   </header>
   <section class="panel hero" aria-label="Tut Studios">
@@ -239,7 +244,7 @@ html.sun-cursor,html.sun-cursor *{cursor:none!important}
   <section class="panel contact"><p>Contact</p><a href="mailto:hello@tutstudios.com" dir="ltr">hello@tutstudios.com</a><ul class="social" aria-label="Follow us"><li><a href="https://www.instagram.com/tutstudiosofficial" rel="noopener noreferrer" aria-label="Instagram @tutstudiosofficial">Instagram</a></li><li><a href="https://www.youtube.com/@tutstudiosofficial" rel="noopener noreferrer" aria-label="YouTube @tutstudiosofficial">YouTube</a></li><li><a href="https://www.tiktok.com/@tutstudiosofficial" rel="noopener noreferrer" aria-label="TikTok @tutstudiosofficial">TikTok</a></li><li><a href="https://x.com/tutstudios" rel="noopener noreferrer" aria-label="X @tutstudios">X</a></li></ul></section>
   <p class="foot">© 2026 Tut Studios</p>
 </div>
-<script src="../assets/cs/sound.js" defer></script>
+<script src="../assets/cs/sound.js?v=2" defer></script>
 <script src="../assets/cs/cursor.js" defer></script>
 </body>
 </html>

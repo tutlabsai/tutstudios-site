@@ -1,14 +1,13 @@
 (function () {
-  var btn = document.querySelector(".snd");
+  var btn = document.querySelector(".mus");
   if (!btn || typeof Audio === "undefined") return;
-  var KEY = "tut-cs-sound";
+  var KEY = "tut-cs-sound-2";
   var LEVEL = 0.25;
   var music = new Audio(new URL("music.mp3", document.currentScript ? document.currentScript.src : location.href).href);
-  music.loop = false;
+  music.loop = true;
   music.preload = "auto";
   music.volume = 0;
-  var LIMIT = 30, FADE_AT = 27;
-  var on = false, fade = null, ending = false;
+  var on = false, fade = null;
   var EVENTS = ["pointerdown", "pointerup", "click", "keydown", "touchend", "touchstart", "wheel", "scroll"];
 
   function remember(v) { try { localStorage.setItem(KEY, v ? "on" : "off"); } catch (e) {} }
@@ -32,31 +31,24 @@
     EVENTS.forEach(function (n) { window.removeEventListener(n, onFirst, true); });
   }
   function start(blocked) {
-    ending = false;
     try { music.currentTime = 0; } catch (e) {}
     var p = music.play();
     function ok() { on = true; show(); unwatch(); ramp(LEVEL, 2000); }
     if (p && p.then) p.then(ok, function () { on = false; show(); if (blocked) blocked(); });
     else ok();
   }
-  function stop(ms) {
+  function stop() {
     on = false; show();
-    ramp(0, ms || 800, function () { music.pause(); music.currentTime = 0; ending = false; });
+    ramp(0, 800, function () { music.pause(); music.currentTime = 0; });
   }
   function onFirst(ev) {
     if (on || muted()) { unwatch(); return; }
-    if (ev.target && ev.target.closest && ev.target.closest(".snd")) return;
+    if (ev.target && ev.target.closest && ev.target.closest(".mus")) return;
     start();
   }
   function watch() {
     EVENTS.forEach(function (n) { window.addEventListener(n, onFirst, { capture: true, passive: true }); });
   }
-
-  music.addEventListener("timeupdate", function () {
-    if (!on || ending) return;
-    if (music.currentTime >= FADE_AT) { ending = true; stop((LIMIT - FADE_AT) * 1000); }
-  });
-  music.addEventListener("ended", function () { if (on) stop(200); });
 
   btn.hidden = false;
   show();
